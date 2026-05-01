@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/nodes.tsv
+data/edges.tsv
+data/edges.sif
